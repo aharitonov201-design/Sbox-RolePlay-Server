@@ -1,0 +1,11 @@
+{
+  "Title": "104th Wolfpack MEDIC Chestplate",
+  "Category": "Shirt",
+  "Model": "models/legions/legion104/roles/legion104_medic_chest.vmdl",
+  "SlotsUnder": "Chest, LeftArm, RightArm, LeftWrist, RightWrist, LeftHand, RightHand",
+  "SlotsOver": 0,
+  "HideBody": "Chest, Hands",
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/legions/legion104/roles/legion104_medic_chest.vmdl"
+}

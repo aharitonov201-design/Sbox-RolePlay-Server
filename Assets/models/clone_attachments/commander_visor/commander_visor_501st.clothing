@@ -1,0 +1,18 @@
+{
+  "Title": "501st Legion Commander Visor",
+  "Subtitle": "Clone Wars Legion Equipment",
+  "Category": "GlassesSun",
+  "ConditionalModels": {},
+  "Parent": null,
+  "Model": "models/clone_attachments/commander_visor/commander_visor_501st.vmdl",
+  "HumanSkinModel": null,
+  "SkinMaterial": null,
+  "EyesMaterial": null,
+  "MaterialGroup": "",
+  "SlotsUnder": 0,
+  "SlotsOver": 0,
+  "HideBody": 0,
+  "Icon": {},
+  "__references": [],
+  "__version": 0
+}

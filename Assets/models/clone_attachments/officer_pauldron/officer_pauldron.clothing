@@ -1,11 +1,18 @@
 {
-  "Title": "Clone Officer Tactical Pauldron",
-  "Category": "Tops",
+  "Title": "Republic Clone Officer Pauldron (Universal)",
+  "Subtitle": "Clone Wars Legion Equipment",
+  "Category": "Chest",
+  "ConditionalModels": {},
+  "Parent": null,
   "Model": "models/clone_attachments/officer_pauldron/officer_pauldron.vmdl",
+  "HumanSkinModel": null,
+  "SkinMaterial": null,
+  "EyesMaterial": null,
+  "MaterialGroup": "",
   "SlotsUnder": 0,
-  "SlotsOver": "Chest",
+  "SlotsOver": 0,
   "HideBody": 0,
-  "DeformationMode": "Normal",
-  "AllowTintSelect": false,
-  "HumanAltModel": "models/clone_attachments/officer_pauldron/officer_pauldron.vmdl"
+  "Icon": {},
+  "__references": [],
+  "__version": 0
 }

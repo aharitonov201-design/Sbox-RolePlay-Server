@@ -1,0 +1,11 @@
+{
+  "Title": "212th Attack Battalion ARC Helmet",
+  "Category": "HatCostume",
+  "Model": "models/legions/legion212/roles/legion212_arc_helmet.vmdl",
+  "SlotsUnder": "HeadTop, HeadBottom",
+  "SlotsOver": "HeadTop, HeadBottom",
+  "HideBody": "Head",
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/legions/legion212/roles/legion212_arc_helmet.vmdl"
+}

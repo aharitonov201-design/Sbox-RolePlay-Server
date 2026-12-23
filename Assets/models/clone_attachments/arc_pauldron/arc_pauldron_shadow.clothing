@@ -1,0 +1,18 @@
+{
+  "Title": "Shadow Troopers ARC Pauldron",
+  "Subtitle": "Clone Wars Legion Equipment",
+  "Category": "Chest",
+  "ConditionalModels": {},
+  "Parent": null,
+  "Model": "models/clone_attachments/arc_pauldron/arc_pauldron_shadow.vmdl",
+  "HumanSkinModel": null,
+  "SkinMaterial": null,
+  "EyesMaterial": null,
+  "MaterialGroup": "",
+  "SlotsUnder": 0,
+  "SlotsOver": 0,
+  "HideBody": 0,
+  "Icon": {},
+  "__references": [],
+  "__version": 0
+}

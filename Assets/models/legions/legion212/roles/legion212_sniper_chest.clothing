@@ -1,0 +1,11 @@
+{
+  "Title": "212th Attack Battalion SNIPER Chestplate",
+  "Category": "Shirt",
+  "Model": "models/legions/legion212/roles/legion212_sniper_chest.vmdl",
+  "SlotsUnder": "Chest, LeftArm, RightArm, LeftWrist, RightWrist, LeftHand, RightHand",
+  "SlotsOver": 0,
+  "HideBody": "Chest, Hands",
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/legions/legion212/roles/legion212_sniper_chest.vmdl"
+}

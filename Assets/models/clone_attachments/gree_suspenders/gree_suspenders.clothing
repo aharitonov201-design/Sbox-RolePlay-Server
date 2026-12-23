@@ -1,0 +1,11 @@
+{
+  "Title": "Commander Gree Tactical Suspenders",
+  "Category": "Chest",
+  "Model": "models/clone_attachments/gree_suspenders/gree_suspenders.vmdl",
+  "SlotsUnder": 0,
+  "SlotsOver": 0,
+  "HideBody": 0,
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/clone_attachments/gree_suspenders/gree_suspenders.vmdl"
+}

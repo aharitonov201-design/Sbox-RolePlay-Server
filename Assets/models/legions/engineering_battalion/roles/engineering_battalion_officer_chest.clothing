@@ -1,0 +1,11 @@
+{
+  "Title": "Clone Engineering Battalion OFFICER Chestplate",
+  "Category": "Shirt",
+  "Model": "models/legions/engineering_battalion/roles/engineering_battalion_officer_chest.vmdl",
+  "SlotsUnder": "Chest, LeftArm, RightArm, LeftWrist, RightWrist, LeftHand, RightHand",
+  "SlotsOver": 0,
+  "HideBody": "Chest, Hands",
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/legions/engineering_battalion/roles/engineering_battalion_officer_chest.vmdl"
+}

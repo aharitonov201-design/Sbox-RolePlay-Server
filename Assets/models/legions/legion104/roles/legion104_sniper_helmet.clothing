@@ -1,0 +1,11 @@
+{
+  "Title": "104th Wolfpack SNIPER Helmet",
+  "Category": "HatCostume",
+  "Model": "models/legions/legion104/roles/legion104_sniper_helmet.vmdl",
+  "SlotsUnder": "HeadTop, HeadBottom",
+  "SlotsOver": "HeadTop, HeadBottom",
+  "HideBody": "Head",
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/legions/legion104/roles/legion104_sniper_helmet.vmdl"
+}

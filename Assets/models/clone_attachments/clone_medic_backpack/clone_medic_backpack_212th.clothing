@@ -1,0 +1,18 @@
+{
+  "Title": "212th Attack Battalion Medic Bacta Backpack",
+  "Subtitle": "Clone Wars Legion Equipment",
+  "Category": "Backpack",
+  "ConditionalModels": {},
+  "Parent": null,
+  "Model": "models/clone_attachments/clone_medic_backpack/clone_medic_backpack_212th.vmdl",
+  "HumanSkinModel": null,
+  "SkinMaterial": null,
+  "EyesMaterial": null,
+  "MaterialGroup": "",
+  "SlotsUnder": 0,
+  "SlotsOver": 0,
+  "HideBody": 0,
+  "Icon": {},
+  "__references": [],
+  "__version": 0
+}

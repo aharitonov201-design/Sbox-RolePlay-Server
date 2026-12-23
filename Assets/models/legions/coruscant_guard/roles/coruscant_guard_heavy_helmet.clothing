@@ -1,0 +1,11 @@
+{
+  "Title": "Coruscant Guard HEAVY Helmet",
+  "Category": "HatCostume",
+  "Model": "models/legions/coruscant_guard/roles/coruscant_guard_heavy_helmet.vmdl",
+  "SlotsUnder": "HeadTop, HeadBottom",
+  "SlotsOver": "HeadTop, HeadBottom",
+  "HideBody": "Head",
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/legions/coruscant_guard/roles/coruscant_guard_heavy_helmet.vmdl"
+}
