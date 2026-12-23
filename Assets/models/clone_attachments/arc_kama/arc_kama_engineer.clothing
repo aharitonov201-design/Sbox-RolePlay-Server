@@ -1,0 +1,11 @@
+{
+  "Title": "Clone ARC Kama (Engineering Battalion)",
+  "Category": "Trousers",
+  "Model": "models/clone_attachments/arc_kama/arc_kama_engineer.vmdl",
+  "SlotsUnder": 0,
+  "SlotsOver": 0,
+  "HideBody": 0,
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/clone_attachments/arc_kama/arc_kama_engineer.vmdl"
+}

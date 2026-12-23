@@ -1,0 +1,11 @@
+{
+  "Title": "Clone ARC Kama (327th Star Corps)",
+  "Category": "Trousers",
+  "Model": "models/clone_attachments/arc_kama/arc_kama_327th.vmdl",
+  "SlotsUnder": 0,
+  "SlotsOver": 0,
+  "HideBody": 0,
+  "DeformationMode": "Normal",
+  "AllowTintSelect": false,
+  "HumanAltModel": "models/clone_attachments/arc_kama/arc_kama_327th.vmdl"
+}
