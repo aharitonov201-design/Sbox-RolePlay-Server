@@ -1,8 +1,8 @@
 {
-  "__guid": "d640a1a9-4173-4d9c-a261-f698d8aec622",
+  "__guid": "119b54c5-47c0-4ae4-a312-6a329e6346e1",
   "GameObjects": [
     {
-      "__guid": "2ac4ca4a-2fd8-45b8-8412-29e90d2625af",
+      "__guid": "7ef4f1b6-8406-4938-9ae7-437e2d9dc81b",
       "Flags": 0,
       "Name": "Sun_KeyLight",
       "Rotation": "-0.16,0.38,0.24,0.88",
@@ -11,7 +11,7 @@
       "Components": [
         {
           "__type": "Sandbox.DirectionalLight",
-          "__guid": "a6dfd70a-a88b-49ce-ade8-af4e499f9293",
+          "__guid": "732a3143-b8e3-4d40-8e77-04dd7163f5bf",
           "FogMode": "Disabled",
           "FogStrength": 0,
           "LightColor": "1,0.98,0.96,1",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "__guid": "8ddb3f0c-e94c-46f1-9ae4-79de8d7c3bfa",
+      "__guid": "83d529e7-c0d8-42c8-969f-0ad24d51883d",
       "Flags": 0,
       "Name": "Studio_FillLight_Left",
       "Position": "-110,-125,82",
@@ -31,7 +31,7 @@
       "Components": [
         {
           "__type": "Sandbox.PointLight",
-          "__guid": "ec3206cb-3284-4db3-8cbb-37af0b2e54f2",
+          "__guid": "7c31cbf2-bb41-46ba-9cb2-79ca86b76136",
           "Attenuation": 1.0,
           "LightColor": "0.82,0.90,1.0,1",
           "Radius": 480,
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "__guid": "0ef28520-4029-4497-8e75-763397c61a05",
+      "__guid": "2415c26d-fbdd-41b8-91c5-ee046a7a2f02",
       "Flags": 0,
       "Name": "Studio_FillLight_Right",
       "Position": "110,-125,82",
@@ -50,7 +50,7 @@
       "Components": [
         {
           "__type": "Sandbox.PointLight",
-          "__guid": "27b96f0b-1072-4ab5-9e85-8828dec64774",
+          "__guid": "aa4d48b0-deb6-4885-8027-8342979b5d8f",
           "Attenuation": 1.0,
           "LightColor": "0.82,0.90,1.0,1",
           "Radius": 480,
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "__guid": "bb72c5fc-29aa-49f3-860c-1ecc45fa2ae4",
+      "__guid": "08a5cb56-2284-4daf-8b27-e619e16b9618",
       "Flags": 0,
       "Name": "2D Skybox",
       "Tags": "skybox",
@@ -67,13 +67,13 @@
       "Components": [
         {
           "__type": "Sandbox.SkyBox2D",
-          "__guid": "d61cd781-797a-4e15-a508-96bc173d79a9",
+          "__guid": "7d7121b0-5959-4573-82b9-1e71d71c1984",
           "SkyMaterial": "materials/skybox/skybox_day_01.vmat",
           "Tint": "1,1,1,1"
         },
         {
           "__type": "Sandbox.EnvmapProbe",
-          "__guid": "29a9127d-1772-42ca-931d-76358456897c",
+          "__guid": "95071df3-19ae-4a5e-8bcc-c3319244eea0",
           "Texture": "textures/cubemaps/default2.vtex",
           "Bounds": {
             "Mins": "-1024,-1024,-512",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "__guid": "b93db57e-0341-4bd6-984d-1e13f77ff3d7",
+      "__guid": "0d564e88-4791-4fd1-8f2c-ff41ecfdcb41",
       "Flags": 0,
       "Name": "Armory_Floor",
       "Position": "0,0,0",
@@ -102,7 +102,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "041701eb-1b9d-4db1-9775-a070ed8f893f",
+          "__guid": "9de5021f-9e8f-4abb-8b2b-b2686f495294",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/plane.vmdl",
@@ -111,7 +111,7 @@
         },
         {
           "__type": "Sandbox.BoxCollider",
-          "__guid": "c40a8060-64dc-435a-acfa-1f83ba47d912",
+          "__guid": "b08d98cd-0a0b-4042-a82b-20df10fbb2c6",
           "Center": "0,0,-5",
           "IsTrigger": false,
           "Scale": "100,100,10",
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "__guid": "92d2695b-4a7f-4e4b-b4c8-e836c976add0",
+      "__guid": "af948bf6-75f4-4435-aece-70b73828c6b6",
       "Flags": 0,
       "Name": "Camera",
       "Position": "-10,-260,86",
@@ -129,7 +129,7 @@
       "Components": [
         {
           "__type": "Sandbox.CameraComponent",
-          "__guid": "8829d1c8-bbb6-486b-a11d-4ea3e91f9841",
+          "__guid": "95515302-5c33-4e81-a303-cb576e694f1f",
           "BackgroundColor": "0.12,0.14,0.18,1",
           "ClearFlags": "All",
           "FieldOfView": 58,
@@ -143,7 +143,7 @@
         },
         {
           "__type": "Sandbox.Tonemapping",
-          "__guid": "ce248d74-f47d-4193-8bfc-0b69cbb28f7f",
+          "__guid": "99149916-dc2a-47e2-bb9e-abd439ec8145",
           "__version": 1,
           "ExposureBias": 1.6,
           "ExposureCompensation": 0,
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "__guid": "0b55ba78-4c9b-43fe-8b1c-dafb0fdf7c4c",
+      "__guid": "15d0f8ae-b92c-44e8-b6b9-df357d36b9f3",
       "Flags": 0,
       "Name": "Workbench_DC17m_IWS_CommandoDeck",
       "Position": "-14,-126,14.00",
@@ -166,7 +166,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "51fba421-5fed-49d3-9a5c-44183b34f227",
+          "__guid": "77baa4f0-4da6-431a-abd3-e296edaa8e84",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -176,7 +176,7 @@
       ]
     },
     {
-      "__guid": "2dbcdfd0-9709-4376-816a-0bd5352a722f",
+      "__guid": "60687184-070f-49ed-837b-2e16899d95d6",
       "Flags": 0,
       "Name": "DC17m_00_BareCore",
       "Position": "-142,-126,35.5",
@@ -186,7 +186,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "a5703d11-6a42-4d7e-8ace-50ecc6765d83",
+          "__guid": "5557a5bd-c4eb-49ca-afb5-fdeb92a6e798",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_core/dc17m_core.vmdl",
           "RenderType": "On",
@@ -194,7 +194,7 @@
         },
         {
           "__type": "CloneWars.Weapons.DC17mModularController",
-          "__guid": "fbc38d77-8654-4e3f-81a5-04775b884434",
+          "__guid": "3cfeab0b-62e3-41c0-9580-6540419d5f2a",
           "ActiveConfiguration": "BareCore",
           "BlasterCloseRangeStun": false,
           "SniperZoomStage": 1
@@ -202,7 +202,7 @@
       ]
     },
     {
-      "__guid": "87532d13-0f66-4f3a-af68-dd32cb451242",
+      "__guid": "1e6e1879-0966-471e-8b59-3c91d91a84c5",
       "Flags": 0,
       "Name": "DC17m_01_BlasterRifle_60rd",
       "Position": "-98,-126,35.5",
@@ -212,7 +212,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "aae9cf98-be96-4fce-823c-53d6a7b88c31",
+          "__guid": "9add99a8-bec8-4c9c-ad1a-9edb3929b090",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_core/dc17m_core.vmdl",
           "RenderType": "On",
@@ -220,7 +220,7 @@
         },
         {
           "__type": "CloneWars.Weapons.DC17mModularController",
-          "__guid": "bbca4154-c394-44d3-8bd8-bc6c98d241d8",
+          "__guid": "a3fc9d18-31f3-41a4-9236-0ba55bf16d5b",
           "ActiveConfiguration": "BlasterRifle",
           "BlasterCloseRangeStun": true,
           "SniperZoomStage": 1
@@ -228,7 +228,7 @@
       ]
     },
     {
-      "__guid": "03c5f474-cd05-4967-afde-1ad833aefea9",
+      "__guid": "c0a3581a-ef85-4371-bc22-9d69df8c4450",
       "Flags": 0,
       "Name": "DC17m_02_Sniper_10x20x",
       "Position": "-30,-126,35.5",
@@ -238,7 +238,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "a21061c8-1408-4a12-b080-2a042f879987",
+          "__guid": "e1713894-e3e4-42dd-82ea-1e26191974fb",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_core/dc17m_core.vmdl",
           "RenderType": "On",
@@ -246,7 +246,7 @@
         },
         {
           "__type": "CloneWars.Weapons.DC17mModularController",
-          "__guid": "e96e553b-04e9-430b-b400-4078be9b4d31",
+          "__guid": "f6e2f196-9fac-4a3f-bf63-1465d61e5c22",
           "ActiveConfiguration": "SniperAttachment",
           "BlasterCloseRangeStun": false,
           "SniperZoomStage": 2
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "__guid": "cc9f588a-f477-40c8-9933-4bc5fb85dad6",
+      "__guid": "fe07dac7-85e9-4d6c-b075-ff4e2cd50528",
       "Flags": 0,
       "Name": "DC17m_03_AntiArmor_Launcher",
       "Position": "26,-126,35.5",
@@ -264,7 +264,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "ddda0042-1d9d-40ec-b0a7-b351fab17fc6",
+          "__guid": "97ba02f6-5620-4a57-b422-c5031de0311c",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_core/dc17m_core.vmdl",
           "RenderType": "On",
@@ -272,7 +272,7 @@
         },
         {
           "__type": "CloneWars.Weapons.DC17mModularController",
-          "__guid": "a3e703a4-132f-4b6b-be09-2c8712cdd4e9",
+          "__guid": "e0f5ec13-6f72-4df2-9cad-3ed043f49698",
           "ActiveConfiguration": "AntiArmorLauncher",
           "BlasterCloseRangeStun": false,
           "SniperZoomStage": 1
@@ -280,7 +280,7 @@
       ]
     },
     {
-      "__guid": "7765a5fb-7311-4efe-a05e-6d488c7fb2a7",
+      "__guid": "36d5a079-d0a6-4a2a-9771-fd1d241e7af7",
       "Flags": 0,
       "Name": "DC17m_04_PEP_StunLaser_20rd",
       "Position": "78,-126,35.5",
@@ -290,7 +290,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "148113d1-fd9e-4380-af9e-82741c41fcbc",
+          "__guid": "5b3a811a-ad80-4716-9611-9cc3a1db5967",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_core/dc17m_core.vmdl",
           "RenderType": "On",
@@ -298,7 +298,7 @@
         },
         {
           "__type": "CloneWars.Weapons.DC17mModularController",
-          "__guid": "bc7ef7eb-c7ce-406b-bd56-579980a22fe3",
+          "__guid": "aebfdad0-f601-4b64-915f-be8773b6fb54",
           "ActiveConfiguration": "PepLaserStun",
           "BlasterCloseRangeStun": false,
           "SniperZoomStage": 1
@@ -306,7 +306,7 @@
       ]
     },
     {
-      "__guid": "65b16ff1-e42d-4831-b228-bb14f9cef286",
+      "__guid": "cbf355d7-b258-45fe-9ad2-de71b87ab4ab",
       "Flags": 0,
       "Name": "DC17m_05_MerrSonn_Breaching",
       "Position": "128,-126,35.5",
@@ -316,7 +316,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "2a9de36e-cfb9-4d07-9021-9e1d7a7cb61f",
+          "__guid": "6f70b5b5-82c9-4ca8-84ec-f8ebcbcae4fa",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_core/dc17m_core.vmdl",
           "RenderType": "On",
@@ -324,7 +324,7 @@
         },
         {
           "__type": "CloneWars.Weapons.DC17mModularController",
-          "__guid": "ac36d5e3-867e-4b1e-bc28-97dfff174475",
+          "__guid": "fa8cda88-4c64-45d4-a6c9-980963116a59",
           "ActiveConfiguration": "BreachingLauncher",
           "BlasterCloseRangeStun": false,
           "SniperZoomStage": 1
@@ -332,7 +332,7 @@
       ]
     },
     {
-      "__guid": "6bf2ab61-0011-4d58-a1b0-e99fcba4fc93",
+      "__guid": "e6803774-9e5c-4c2b-9f92-5d07d8fc0949",
       "Flags": 0,
       "Name": "DC17m_Mod_01_Blaster_Detached",
       "Position": "-98,-126,53.5",
@@ -342,7 +342,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "dd9642d3-6810-43e1-9954-ab0352ab088c",
+          "__guid": "2ad64f2c-0190-407a-bc61-a7f51bce5113",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_mod_blaster/dc17m_mod_blaster.vmdl",
           "RenderType": "On",
@@ -351,7 +351,7 @@
       ]
     },
     {
-      "__guid": "2871dff2-dbb2-48dc-bf65-996020c33239",
+      "__guid": "b0f3a099-ae29-4dd5-9f86-2609cb9b21bd",
       "Flags": 0,
       "Name": "DC17m_Mod_02_Sniper_Detached",
       "Position": "-30,-126,53.5",
@@ -361,7 +361,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "5a93e727-7c15-4274-aec0-fc3225b20ab9",
+          "__guid": "24737cf4-d0ed-4b91-833a-5610efffc308",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_mod_sniper/dc17m_mod_sniper.vmdl",
           "RenderType": "On",
@@ -370,7 +370,7 @@
       ]
     },
     {
-      "__guid": "842bb258-6a55-4848-bfb8-5f2ae97140df",
+      "__guid": "19bebe0f-2481-4095-a3c4-6cb35f82f1f0",
       "Flags": 0,
       "Name": "DC17m_Mod_03_AntiArmor_Detached",
       "Position": "26,-126,53.5",
@@ -380,7 +380,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "3f04c77d-1da3-4580-b801-f69ae89481ef",
+          "__guid": "0ae1bcce-c409-4766-9dc3-b774ba88ace9",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_mod_antiarmor/dc17m_mod_antiarmor.vmdl",
           "RenderType": "On",
@@ -389,7 +389,7 @@
       ]
     },
     {
-      "__guid": "f05a50ed-e775-41ba-aae7-1c47ca51034d",
+      "__guid": "80e342cf-595f-4fe2-8ce2-18b25fb6b39e",
       "Flags": 0,
       "Name": "DC17m_Mod_04_PEP_Detached",
       "Position": "78,-126,53.5",
@@ -399,7 +399,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "1220e5ae-296d-4856-b9b0-72c86abdb727",
+          "__guid": "d5094543-8d4b-4189-8d06-d1dd4c16a18f",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_mod_pep/dc17m_mod_pep.vmdl",
           "RenderType": "On",
@@ -408,7 +408,7 @@
       ]
     },
     {
-      "__guid": "f2092713-6787-4643-8e66-451c439dfa1d",
+      "__guid": "d60fb78c-81cd-4908-967b-40da585f1a1d",
       "Flags": 0,
       "Name": "DC17m_Mod_05_Breaching_Detached",
       "Position": "128,-126,53.5",
@@ -418,7 +418,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "fa8fe082-e71a-412d-a89d-420248a6ba45",
+          "__guid": "6b1f3e43-28dd-487f-9ed9-8988179aa4d8",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_mod_breaching/dc17m_mod_breaching.vmdl",
           "RenderType": "On",
@@ -427,7 +427,7 @@
       ]
     },
     {
-      "__guid": "ae14525b-53e2-4f77-9e55-281ecc147a25",
+      "__guid": "4f1541f0-a650-44c2-b07b-8f9b9523906e",
       "Flags": 0,
       "Name": "Workbench_A_Optics_4x",
       "Position": "-155,-72,13.00",
@@ -437,7 +437,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "c635be32-05e7-490d-b65e-d0a2f39bfe6c",
+          "__guid": "f6203a13-e4a5-4506-8efa-c506aa5fbfb9",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -447,7 +447,7 @@
       ]
     },
     {
-      "__guid": "bb5ae74b-443f-409c-9d6c-ce0959b9897c",
+      "__guid": "d0c7d666-77cb-423d-b4fe-8165d5f3be4a",
       "Flags": 0,
       "Name": "Att_01_Optic_Holo_1x",
       "Position": "-184,-72,27.5",
@@ -457,7 +457,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "7b9ab3a9-a062-4485-a612-779e929336c1",
+          "__guid": "f6a40e80-3500-464d-8aa2-afc19a040ba1",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/optic_holo_1x/optic_holo_1x.vmdl",
           "RenderType": "On",
@@ -466,7 +466,7 @@
       ]
     },
     {
-      "__guid": "d2bf8076-50a1-4ee4-8ad8-b44b5a4aafa2",
+      "__guid": "8c0bca35-689c-4751-a2d0-9b2936107a0d",
       "Flags": 0,
       "Name": "Att_02_Optic_Reflex_1_5x",
       "Position": "-168,-72,27.5",
@@ -476,7 +476,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "eeab883a-bf5a-41c1-84de-94dcab235712",
+          "__guid": "fb16ced9-3a2f-418e-a40a-f3c0acb1a6d5",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/optic_reflex_1_5x/optic_reflex_1_5x.vmdl",
           "RenderType": "On",
@@ -485,7 +485,7 @@
       ]
     },
     {
-      "__guid": "34f1f66d-48c4-4121-9818-34d8ffe5091f",
+      "__guid": "a1bf583a-30fd-41bb-b6a0-3614011414a0",
       "Flags": 0,
       "Name": "Att_03_Optic_ACOG_4x",
       "Position": "-148,-72,27.5",
@@ -495,7 +495,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "edd324c6-b70e-49df-b7c9-02c0ce683f85",
+          "__guid": "8617fc90-77ee-4c49-bc27-c4e3d61d6cbe",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/optic_acog_4x/optic_acog_4x.vmdl",
           "RenderType": "On",
@@ -504,7 +504,7 @@
       ]
     },
     {
-      "__guid": "fe1886dd-a057-4911-8afe-10db27a8c956",
+      "__guid": "94a8c819-2bd1-4131-8cc5-03319057bbe7",
       "Flags": 0,
       "Name": "Att_04_Optic_Sniper_8x",
       "Position": "-122,-72,27.5",
@@ -514,7 +514,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "8da04628-acd8-4085-b98c-b0bb872d24d1",
+          "__guid": "e0afe60a-9364-4284-8482-762e19c58b72",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/optic_sniper_8x/optic_sniper_8x.vmdl",
           "RenderType": "On",
@@ -523,7 +523,7 @@
       ]
     },
     {
-      "__guid": "570e2191-1d25-4c17-b9b6-5485c90550e4",
+      "__guid": "ea1eafcf-ccc8-40ab-b648-3242a285c85c",
       "Flags": 0,
       "Name": "Workbench_B_PlasmaBarrels_3x",
       "Position": "-62,-72,13.00",
@@ -533,7 +533,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "cf5ad4bf-3cc3-431e-aee7-0e246307daa5",
+          "__guid": "454a9263-6258-4604-9ed4-93276d5ec739",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -543,7 +543,7 @@
       ]
     },
     {
-      "__guid": "538467e6-ea14-4184-9976-1816f327ec51",
+      "__guid": "bf6f8cdb-e5a0-4dcf-af08-edafb99ebfc3",
       "Flags": 0,
       "Name": "Att_05_Barrel_CryoCoolingShroud",
       "Position": "-88,-72,30.5",
@@ -553,7 +553,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "1be52d98-20d0-4b30-8b99-ba5d6fa07b84",
+          "__guid": "c7fd27ff-b4a7-401a-9229-469fe4df3ab4",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/barrel_cooling_shroud/barrel_cooling_shroud.vmdl",
           "RenderType": "On",
@@ -562,7 +562,7 @@
       ]
     },
     {
-      "__guid": "650726aa-0aa7-4971-aca6-45d07e3321d2",
+      "__guid": "fdf5b2c8-5085-40a7-bd0e-6a239e5ea28e",
       "Flags": 0,
       "Name": "Att_06_Barrel_PlasmaFocuser",
       "Position": "-66,-72,30.5",
@@ -572,7 +572,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "0d7db1c7-d960-46d1-ad07-46c58d367350",
+          "__guid": "42a807bc-b70f-4749-8af6-e51f0cbad99e",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/barrel_plasma_focuser/barrel_plasma_focuser.vmdl",
           "RenderType": "On",
@@ -581,7 +581,7 @@
       ]
     },
     {
-      "__guid": "d9e2a368-1ac4-4d07-9270-a7ded231c23f",
+      "__guid": "753f89dd-6fca-432d-9d02-7381203d0b7f",
       "Flags": 0,
       "Name": "Att_07_Barrel_IonStabilizer",
       "Position": "-43,-72,30.5",
@@ -591,7 +591,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "5cf30ddd-388e-48df-9062-99a04fad8981",
+          "__guid": "55996e56-9c1d-43b3-a0fb-817e4e381849",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/barrel_ion_stabilizer/barrel_ion_stabilizer.vmdl",
           "RenderType": "On",
@@ -600,7 +600,7 @@
       ]
     },
     {
-      "__guid": "62ccef9b-3c4f-4d3e-912a-06da46bdef81",
+      "__guid": "a5c2e599-1aed-4057-b9a6-6b5540840a82",
       "Flags": 0,
       "Name": "Workbench_C_Underbarrel_5x",
       "Position": "44,-72,13.00",
@@ -610,7 +610,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "852a342c-f374-466e-9c26-167fec9b4907",
+          "__guid": "de888651-b635-43ca-ad8e-a4c557a9a7ae",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -620,7 +620,7 @@
       ]
     },
     {
-      "__guid": "31c03721-694b-4af3-80d2-415d73cf2cfe",
+      "__guid": "a301dbc3-0ad3-4c4c-aba3-0b231541995a",
       "Flags": 0,
       "Name": "Att_08_UB_GrenadeLauncher",
       "Position": "2,-72,35.0",
@@ -630,7 +630,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "0fa36379-03fa-417c-8722-0d79e51728c9",
+          "__guid": "e2f2ba4d-354e-449f-9b05-dc312e8b83ef",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/ub_grenade_launcher/ub_grenade_launcher.vmdl",
           "RenderType": "On",
@@ -639,7 +639,7 @@
       ]
     },
     {
-      "__guid": "e1c822fa-eec4-4505-868d-8229a3c99951",
+      "__guid": "5fe91677-cf31-494a-b4af-c58b77ba351c",
       "Flags": 0,
       "Name": "Att_09_Grip_Vertical",
       "Position": "22,-72,36.5",
@@ -649,7 +649,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "da6d02cb-dde8-4102-8e9b-07850b86885e",
+          "__guid": "736d1d1e-4ef9-4df6-aab3-c64a4ec5aa5a",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/grip_vertical/grip_vertical.vmdl",
           "RenderType": "On",
@@ -658,7 +658,7 @@
       ]
     },
     {
-      "__guid": "8f57fd44-f653-4951-a2dc-1301441f7731",
+      "__guid": "3ccdb6c0-2872-4608-9598-74990f47bd51",
       "Flags": 0,
       "Name": "Att_10_Grip_Angled",
       "Position": "38,-72,33.5",
@@ -668,7 +668,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "b9d0fc46-8a0c-43bd-a3db-b54041b4f04e",
+          "__guid": "4c94ab3c-2ce9-4543-8288-333f60e84fc7",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/grip_angled/grip_angled.vmdl",
           "RenderType": "On",
@@ -677,7 +677,7 @@
       ]
     },
     {
-      "__guid": "9feff6c1-b3f9-425c-be3f-b7409dda4270",
+      "__guid": "212e05bd-4732-41e4-8b34-4aacdb4b647e",
       "Flags": 0,
       "Name": "Att_11_Grip_BipodFolded",
       "Position": "56,-72,33.5",
@@ -687,7 +687,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "c98a50d9-1bb5-4c95-a234-3eec47c98f97",
+          "__guid": "abea89e9-b617-41b8-ad18-bce740d21d57",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/grip_bipod_folded/grip_bipod_folded.vmdl",
           "RenderType": "On",
@@ -696,7 +696,7 @@
       ]
     },
     {
-      "__guid": "0e1ddfb9-4ee5-4241-bd0f-c850b7f3042d",
+      "__guid": "97c82427-f47c-435b-9b55-3480aa7d748d",
       "Flags": 0,
       "Name": "Att_11b_Grip_DC15S_FoldedStock",
       "Position": "82,-72,30.5",
@@ -706,7 +706,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "18667fff-549e-4e8a-968a-567240fcab45",
+          "__guid": "a6ee60a8-77a4-4ef4-8146-347306141a00",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/grip_dc15s_folded_stock/grip_dc15s_folded_stock.vmdl",
           "RenderType": "On",
@@ -715,7 +715,7 @@
       ]
     },
     {
-      "__guid": "0c7dfba6-e0ff-48ff-8c4f-03d51ebdae9f",
+      "__guid": "c92af84d-22ec-4e35-947d-5c12fa1afaa5",
       "Flags": 0,
       "Name": "Workbench_D_EnergyCells_3x",
       "Position": "142,-72,13.00",
@@ -725,7 +725,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "3b9ed89c-25f3-42b8-964b-6e268c70a75b",
+          "__guid": "cad54693-43d4-46ca-90fa-3ac9ec98c750",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "__guid": "9003788a-cde2-460c-97b5-08ca9933d846",
+      "__guid": "af60f269-1eb0-491c-a133-dca477e4569a",
       "Flags": 0,
       "Name": "Att_12_Mag_StandardCell",
       "Position": "122,-72,30.0",
@@ -745,7 +745,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "112c461b-b905-4e34-a97d-013adf1ee92b",
+          "__guid": "7a1f8012-70b1-4565-b9c2-910a8be49e5e",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/mag_standard_cell/mag_standard_cell.vmdl",
           "RenderType": "On",
@@ -754,7 +754,7 @@
       ]
     },
     {
-      "__guid": "5864431f-c101-4b02-8323-a545f56ff550",
+      "__guid": "f460e0e2-f380-4f04-aafd-0a81ec637013",
       "Flags": 0,
       "Name": "Att_13_Mag_ExtendedCell",
       "Position": "140,-72,30.0",
@@ -764,7 +764,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "45f4b12e-4fbf-48b5-bae0-2aeb959bfecc",
+          "__guid": "8e9ae218-da78-44d8-9dcb-1e697c6219cd",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/mag_extended_cell/mag_extended_cell.vmdl",
           "RenderType": "On",
@@ -773,7 +773,7 @@
       ]
     },
     {
-      "__guid": "6876a17f-245e-4f24-b452-f03349a09ece",
+      "__guid": "2f848ced-28d6-47c9-9aca-1ee29d0b84ad",
       "Flags": 0,
       "Name": "Att_14_Mag_DrumCell",
       "Position": "160,-72,31.5",
@@ -783,7 +783,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "6cf0a6d3-152f-4a87-9ace-8e49b25ccd12",
+          "__guid": "7eac6c4d-36ce-4114-b4af-3628266c8990",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/attachments/mag_drum_cell/mag_drum_cell.vmdl",
           "RenderType": "On",
@@ -792,7 +792,7 @@
       ]
     },
     {
-      "__guid": "afa99e17-a987-4892-a341-a1fe177c4a4c",
+      "__guid": "9970136c-2dea-4911-812c-1ad3d6ff4609",
       "Flags": 0,
       "Name": "Pedestal_00_DC15X_Sniper",
       "Position": "-232,-12,16.00",
@@ -802,7 +802,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "45c79da9-41c9-46e6-87b7-87ad1a684dab",
+          "__guid": "cc17de3b-32cc-482b-a97f-a526d15a6da5",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -812,7 +812,7 @@
       ]
     },
     {
-      "__guid": "58c01079-f088-43b7-b5a1-6cadb1e2a4a3",
+      "__guid": "cb73923f-2c4f-45aa-8807-4db3f5e0aa32",
       "Flags": 0,
       "Name": "00_DC15X_Sniper_Base",
       "Position": "-244,-12,38.5",
@@ -822,7 +822,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "e40d9fff-bb79-4905-ab00-f146dc8e63fc",
+          "__guid": "0f10f1eb-f822-4ff3-86a7-8c4c39bd304e",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc15x_sniper/dc15x_sniper.vmdl",
           "RenderType": "On",
@@ -831,7 +831,7 @@
       ]
     },
     {
-      "__guid": "9aebfb5d-5d4f-4f69-b5af-cae93a05dced",
+      "__guid": "f43acf7c-d8c6-47ce-b525-d2828fac8cd6",
       "Flags": 0,
       "Name": "00b_DC15X_Sniper_ModularKit",
       "Position": "-244,-12,57.5",
@@ -841,7 +841,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "f8b1fe29-d531-47b6-b57f-956c82bf406f",
+          "__guid": "b8d1b4eb-38c0-4c8b-ac39-1fc971430825",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc15x_sniper/dc15x_sniper.vmdl",
           "RenderType": "On",
@@ -849,7 +849,7 @@
         },
         {
           "__type": "CloneWars.Weapons.ModularWeaponController",
-          "__guid": "0fc7f8d0-530f-47f8-b03b-8dfdae67de46",
+          "__guid": "e3b86da2-6102-4641-abc9-9e25c0eb312f",
           "WeaponId": "DC15X_Sniper",
           "Optic": "Sniper8x",
           "BarrelMod": "IonStabilizer",
@@ -860,7 +860,7 @@
       ]
     },
     {
-      "__guid": "b174467c-5305-4c4b-84da-a86e831dcf30",
+      "__guid": "9c638fb7-5235-4c9d-ac62-9644b46ac099",
       "Flags": 0,
       "Name": "Pedestal_01_DC15A_Rifle",
       "Position": "-160,-12,16.00",
@@ -870,7 +870,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "2d4bf188-2a8c-4737-8a0d-7619809b7c19",
+          "__guid": "6dde2437-f5f6-42f9-ab19-f33d178a4cd7",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -880,7 +880,7 @@
       ]
     },
     {
-      "__guid": "1f1c33f3-bd13-4586-ac28-92be3526f260",
+      "__guid": "1c41ad80-2a42-4dd4-90fc-8a3f2134aa77",
       "Flags": 0,
       "Name": "01_DC15A_Rifle_Base",
       "Position": "-172,-12,38.5",
@@ -890,7 +890,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "1753900d-2628-47af-a5f6-b5ab55381d5e",
+          "__guid": "191f7680-c89b-4c7a-9b3c-bfe56da1de6a",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc15a_blaster/dc15a_blaster.vmdl",
           "RenderType": "On",
@@ -899,7 +899,7 @@
       ]
     },
     {
-      "__guid": "90561706-1530-4dc0-8c16-0ad735fd07e9",
+      "__guid": "e0acf702-51bb-49b2-893a-1a332a5ce850",
       "Flags": 0,
       "Name": "01b_DC15A_Rifle_ModularStunKit",
       "Position": "-172,-12,57.5",
@@ -909,7 +909,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "8030aabc-80dc-4d87-9127-a6af3bf25a63",
+          "__guid": "ea911484-8df2-4f50-956c-7534db5af83c",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc15a_blaster/dc15a_blaster.vmdl",
           "RenderType": "On",
@@ -917,7 +917,7 @@
         },
         {
           "__type": "CloneWars.Weapons.ModularWeaponController",
-          "__guid": "fd3d0a27-a359-498e-bb59-5893f4751c3f",
+          "__guid": "6eb10b4d-0b6c-4a97-97bf-668e14e85e4c",
           "WeaponId": "DC15A_Rifle",
           "Optic": "Tactical4x",
           "BarrelMod": "PlasmaFocuser",
@@ -928,7 +928,7 @@
       ]
     },
     {
-      "__guid": "af36164f-f4be-47c2-a452-2820c8af8e7c",
+      "__guid": "c9d768fe-fe53-451b-b536-bd828ec8089b",
       "Flags": 0,
       "Name": "Pedestal_02_DC15S_Carbine",
       "Position": "-102,-12,16.00",
@@ -938,7 +938,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "d27adc1d-3b47-4a11-910e-9282c7e9b817",
+          "__guid": "07686676-61a3-4f10-94ad-878fe1f80dd4",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -948,7 +948,7 @@
       ]
     },
     {
-      "__guid": "e6abae64-074e-4530-b216-34320df7ef7c",
+      "__guid": "5d2b3a45-c9a9-4492-bdb4-19821b70fd7e",
       "Flags": 0,
       "Name": "02_DC15S_Carbine_WithFoldedStockMod",
       "Position": "-108,-12,38.5",
@@ -958,7 +958,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "e648fa87-19cc-4706-82f1-4b0f10cc1759",
+          "__guid": "be8f9fe2-820c-4f78-8e38-a2dd0513ede6",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc15a_carbine/dc15a_carbine.vmdl",
           "RenderType": "On",
@@ -966,7 +966,7 @@
         },
         {
           "__type": "CloneWars.Weapons.ModularWeaponController",
-          "__guid": "3996347f-a78d-4577-940e-eb61e04ee993",
+          "__guid": "08fc4cea-768d-4faa-bb30-74387986c42f",
           "WeaponId": "DC15S_Carbine",
           "Optic": "None",
           "BarrelMod": "None",
@@ -977,7 +977,7 @@
       ]
     },
     {
-      "__guid": "e040c251-4e1f-41c4-8204-3812049cadd5",
+      "__guid": "840b4789-5dbf-433e-b730-f10813b587bc",
       "Flags": 0,
       "Name": "02b_DC15S_Carbine_ModularStunKit",
       "Position": "-108,-12,57.5",
@@ -987,7 +987,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "3adaeb2c-1638-4822-9f95-7a49e933d9ac",
+          "__guid": "2b4583b8-0b6c-481a-9ef2-8d40248c6fe7",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc15a_carbine/dc15a_carbine.vmdl",
           "RenderType": "On",
@@ -995,7 +995,7 @@
         },
         {
           "__type": "CloneWars.Weapons.ModularWeaponController",
-          "__guid": "6815cae6-5e3a-49e0-9d04-288dbf6da0dc",
+          "__guid": "153f4635-1d95-46d0-9dc9-8f545ee06e7a",
           "WeaponId": "DC15S_Carbine",
           "Optic": "Holo1x",
           "BarrelMod": "CryoCoolingShroud",
@@ -1006,7 +1006,7 @@
       ]
     },
     {
-      "__guid": "af13deb0-d62a-49a8-acd4-dda7d363baaf",
+      "__guid": "25bddc84-322a-4a1a-923c-babf692fc1e6",
       "Flags": 0,
       "Name": "Pedestal_03_DC17m_IWS",
       "Position": "-56,-12,16.00",
@@ -1016,7 +1016,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "148c9cb6-b4d9-4bb3-8d34-f13ba5fcb5b0",
+          "__guid": "ad81ea45-2a5a-48ad-801f-95abe87b6a15",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -1026,7 +1026,7 @@
       ]
     },
     {
-      "__guid": "a9ac1fe9-9d40-4a9d-8d2a-0e8ae4a06b73",
+      "__guid": "087d665b-6206-47df-8cd8-5b61dbbddadb",
       "Flags": 0,
       "Name": "03_DC17m_IWS_1x",
       "Position": "-58,-12,38.5",
@@ -1036,7 +1036,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "c0209d7b-58c1-42b4-b0be-259a71e568d0",
+          "__guid": "1b5e41fd-841d-4cdb-b0e7-51c9154dffe9",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_core/dc17m_core.vmdl",
           "RenderType": "On",
@@ -1044,7 +1044,7 @@
         },
         {
           "__type": "CloneWars.Weapons.DC17mModularController",
-          "__guid": "4c4b6eed-f234-47c7-a174-3c475722bdc5",
+          "__guid": "dc618c1f-9274-4ee0-b7ad-cd08c92e93b2",
           "ActiveConfiguration": "BlasterRifle",
           "BlasterCloseRangeStun": false,
           "SniperZoomStage": 1
@@ -1052,7 +1052,7 @@
       ]
     },
     {
-      "__guid": "fa149e94-33d2-40e6-91c3-94abb747389b",
+      "__guid": "e198ffa3-6332-4afd-992d-499db95335ed",
       "Flags": 0,
       "Name": "03b_DC17m_IWS_Reverse",
       "Position": "-54,-12,55",
@@ -1062,7 +1062,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "b2c58a4e-74af-4dfe-a31b-ea06b7c729c9",
+          "__guid": "dd1eaa9a-4f9d-4178-9ca8-45d456bae78e",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17m_modules/dc17m_core/dc17m_core.vmdl",
           "RenderType": "On",
@@ -1070,7 +1070,7 @@
         },
         {
           "__type": "CloneWars.Weapons.DC17mModularController",
-          "__guid": "b7159d38-28d8-41af-bbee-b7cac95fec34",
+          "__guid": "403f101b-7975-4832-91a6-ff9ebbe31c7e",
           "ActiveConfiguration": "BlasterRifle",
           "BlasterCloseRangeStun": false,
           "SniperZoomStage": 1
@@ -1078,7 +1078,7 @@
       ]
     },
     {
-      "__guid": "a3f1230e-da0d-49d8-a256-d648113606b4",
+      "__guid": "5c3e5728-5590-4734-b7a9-e66f2895f382",
       "Flags": 0,
       "Name": "Pedestal_04_WESTAR_M5",
       "Position": "-6,-12,16.00",
@@ -1088,7 +1088,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "29588f59-4eb0-4ad7-a5e1-c60e728beb2a",
+          "__guid": "5055b95a-bfd8-4cee-afe3-d363609da6c7",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -1098,7 +1098,7 @@
       ]
     },
     {
-      "__guid": "15ad6651-d29b-40ed-9306-5ce871159ed9",
+      "__guid": "aaa0c533-5a56-4b78-8682-d0ca9ea7a84d",
       "Flags": 0,
       "Name": "04_WESTAR_M5_Base",
       "Position": "-12,-12,38.5",
@@ -1108,7 +1108,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "78a8dde3-db3f-4db5-a147-96d6899ae1f3",
+          "__guid": "5495b6cb-6719-4091-bf79-ed7389e32b42",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/westar_m5/westar_m5.vmdl",
           "RenderType": "On",
@@ -1117,7 +1117,7 @@
       ]
     },
     {
-      "__guid": "1ddcadbb-ad62-49fd-8f71-87f32fc3fb77",
+      "__guid": "49c85bf0-fe4b-475f-9851-bb1aadfe18bf",
       "Flags": 0,
       "Name": "04b_WESTAR_M5_ModularKit",
       "Position": "-12,-12,57.5",
@@ -1127,7 +1127,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "85a202f4-3c09-4a76-baa5-3e2148a4f99e",
+          "__guid": "48a5a395-c5bd-4508-8495-abc92eaa2418",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/westar_m5/westar_m5.vmdl",
           "RenderType": "On",
@@ -1135,7 +1135,7 @@
         },
         {
           "__type": "CloneWars.Weapons.ModularWeaponController",
-          "__guid": "18550135-757f-4391-8139-9716afe9e76b",
+          "__guid": "45e8bc01-c16b-4114-b300-478b4162313a",
           "WeaponId": "WESTAR_M5",
           "Optic": "Tactical4x",
           "BarrelMod": "PlasmaFocuser",
@@ -1146,7 +1146,7 @@
       ]
     },
     {
-      "__guid": "e0c7044e-afea-469c-b762-e549b3b5fe19",
+      "__guid": "2e7c3a16-669d-4902-a5e8-1f7622e3e47f",
       "Flags": 0,
       "Name": "Pedestal_05_Sidearms",
       "Position": "56,-12,16.00",
@@ -1156,7 +1156,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "90349871-bba0-4dcd-937e-3a41f1aa64a2",
+          "__guid": "6535de86-3c8d-4c2e-9e1d-5df49911ed9e",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -1166,7 +1166,7 @@
       ]
     },
     {
-      "__guid": "e716e7fd-b5fc-4db4-b13f-ff815afd1063",
+      "__guid": "2bdb067f-1e0d-4fc2-82b8-f6166401d4ac",
       "Flags": 0,
       "Name": "05a_DC15S_Pistol_1x",
       "Position": "34,-12,37.5",
@@ -1176,7 +1176,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "0539a24e-3af8-49e0-a1c7-34bbc3655b37",
+          "__guid": "995acc47-ebe8-4366-bd5d-9ded0103b4da",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc15s_blaster/dc15s_blaster.vmdl",
           "RenderType": "On",
@@ -1185,7 +1185,7 @@
       ]
     },
     {
-      "__guid": "a787700b-6e65-40e6-aef6-aea64cd11b2c",
+      "__guid": "f270d290-c91d-4612-b2c4-c36039cab246",
       "Flags": 0,
       "Name": "05b_DC17_HandBlaster_1x",
       "Position": "56,-12,37.5",
@@ -1195,7 +1195,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "304ea410-6e78-4176-821c-cba1df45e8d2",
+          "__guid": "f9ce4d1d-0abd-4540-a0b5-246e59e004e3",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17_blaster/dc17_blaster.vmdl",
           "RenderType": "On",
@@ -1204,7 +1204,7 @@
       ]
     },
     {
-      "__guid": "cf5543a1-be09-436b-905e-df40db137a63",
+      "__guid": "43cfa5dc-099a-41e9-9525-65f67a1e24a2",
       "Flags": 0,
       "Name": "05c_DC17a_CommandoPistol_1x",
       "Position": "76,-12,37.5",
@@ -1214,7 +1214,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "dd0ddb04-6079-4ab5-b6d3-48775ceb3df6",
+          "__guid": "815ffbe1-a005-4785-95b7-4ebbd916b976",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17a_blaster/dc17a_blaster.vmdl",
           "RenderType": "On",
@@ -1223,7 +1223,7 @@
       ]
     },
     {
-      "__guid": "3ff2ba9d-784f-4b7f-936e-dbebd0eb41e4",
+      "__guid": "c767541a-5f9f-4253-a528-e57b764c08cc",
       "Flags": 0,
       "Name": "05d_DC17a_CloseUp_1_6x",
       "Position": "62,-12,55.5",
@@ -1233,7 +1233,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "a5327505-5e62-4812-8c6a-41d826bc057b",
+          "__guid": "8aeaac4d-117d-49bd-992b-a4143bf4ed94",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/dc17a_blaster/dc17a_blaster.vmdl",
           "RenderType": "On",
@@ -1242,7 +1242,7 @@
       ]
     },
     {
-      "__guid": "5f1e21cb-cd25-4294-9f4e-cc4339b4797e",
+      "__guid": "e9ff4f5b-4184-4df2-bf43-c1c1536fe9df",
       "Flags": 0,
       "Name": "Pedestal_06_Z6_Rotary",
       "Position": "124,-12,16.00",
@@ -1252,7 +1252,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "4df2dfa4-db06-4855-adab-ee6cc4ebd58f",
+          "__guid": "18661681-7044-4ebf-9ee7-b278d2af4303",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -1262,7 +1262,7 @@
       ]
     },
     {
-      "__guid": "6d8a988f-fa54-4ae8-820a-9d734b134949",
+      "__guid": "a5cf554f-d9f3-47c8-b6b8-a88128941f3c",
       "Flags": 0,
       "Name": "06_Z6_Rotary_Blaster_Spinning_1x",
       "Position": "124,-12,39.5",
@@ -1272,7 +1272,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "c55f75b3-733c-4b6c-8d9c-6b4a748d67a4",
+          "__guid": "7ef113a2-c10b-4bfb-affb-e211fa0cc4d0",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/z6_rotary_blaster/z6_rotary_body.vmdl",
           "RenderType": "On",
@@ -1280,7 +1280,7 @@
         },
         {
           "__type": "CloneWars.Equipment.Z6RotaryBarrelSpinner",
-          "__guid": "7d7118a5-1da1-44fe-a800-7175f61d52c8",
+          "__guid": "e25c4135-c223-4580-8717-88e0195bcd56",
           "IsSpinning": true,
           "SpinInEditor": true,
           "MaxSpinSpeed": 540,
@@ -1290,7 +1290,7 @@
       ],
       "Children": [
         {
-          "__guid": "04f00373-435d-41a4-a3ff-32735023c0d8",
+          "__guid": "28aaaeb4-1314-4338-90cd-77bc239b5bad",
           "Flags": 0,
           "Name": "BarrelRotor",
           "Position": "0,0,0",
@@ -1300,7 +1300,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "6b14491f-6262-4bbe-9466-c40699464428",
+              "__guid": "41a4971c-fb14-47ae-b77f-1c8c3e8da7cb",
               "BodyGroups": 18446744073709551615,
               "Model": "models/weapons/z6_rotary_blaster/z6_rotary_barrels.vmdl",
               "RenderType": "On",
@@ -1311,7 +1311,7 @@
       ]
     },
     {
-      "__guid": "3f43c67c-6310-4863-96df-567923da5094",
+      "__guid": "982c174d-18c3-4311-ab95-84dffd981f5c",
       "Flags": 0,
       "Name": "06b_Z6_Rotary_Static_Reverse",
       "Position": "124,-12,58",
@@ -1321,7 +1321,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "52d1e96f-cc57-4061-ac54-5affcdb7f670",
+          "__guid": "8854971f-38c2-498a-98d6-39796b167a3a",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/z6_rotary_blaster/z6_rotary_blaster.vmdl",
           "RenderType": "On",
@@ -1330,7 +1330,7 @@
       ]
     },
     {
-      "__guid": "366d7ce0-8712-4abe-9c6b-ef05c34865d5",
+      "__guid": "80f12f9a-2713-4bbd-b247-493ebd98b877",
       "Flags": 0,
       "Name": "Pedestal_07_RPS6",
       "Position": "184,-12,16.00",
@@ -1340,7 +1340,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "6235a226-d438-4466-bb77-c6e7068a42dc",
+          "__guid": "b8c5ee4a-f838-4051-8833-2d1c04beef6f",
           "BodyGroups": 18446744073709551615,
           "MaterialOverride": "materials/default.vmat",
           "Model": "models/dev/box.vmdl",
@@ -1350,7 +1350,7 @@
       ]
     },
     {
-      "__guid": "336295aa-365e-4a49-aadd-6c109a8a7522",
+      "__guid": "af578472-75dd-4729-9c5e-2b9c4c7a9911",
       "Flags": 0,
       "Name": "07_RPS6_Rocket_Launcher_1x",
       "Position": "186,-12,39",
@@ -1360,7 +1360,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "36f0c7f5-5a44-4a42-b2f4-f6b1d88ba237",
+          "__guid": "2c3440bb-a48c-4e82-93b5-6a4eda4f3af7",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/rps6_launcher/rps6_launcher.vmdl",
           "RenderType": "On",
@@ -1369,7 +1369,7 @@
       ]
     },
     {
-      "__guid": "d5323b4b-9483-4e71-a2fe-4d7ca9362b21",
+      "__guid": "b78636d1-db42-4a13-b168-217e1a23a57a",
       "Flags": 0,
       "Name": "07b_RPS6_Reverse",
       "Position": "182,-12,56",
@@ -1379,7 +1379,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "dd702444-af48-4218-acb8-d8319fc24bed",
+          "__guid": "1bb14511-c5eb-45ff-b500-0a0a9e0fab5b",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/rps6_launcher/rps6_launcher.vmdl",
           "RenderType": "On",
@@ -1388,7 +1388,7 @@
       ]
     },
     {
-      "__guid": "c89f39fd-acd0-4992-8a43-6ab65a4eb8c4",
+      "__guid": "a2a6a938-3712-4be9-99f2-fdd14c77b2f1",
       "Flags": 0,
       "Name": "08_Clone_Mortar_Deployed_Ground",
       "Position": "238,-12,0",
@@ -1398,7 +1398,7 @@
       "Components": [
         {
           "__type": "Sandbox.ModelRenderer",
-          "__guid": "fc0496fd-4258-4d34-a3ef-af122782fcc7",
+          "__guid": "743ba202-0b94-4a4d-9524-3b6cb928a142",
           "BodyGroups": 18446744073709551615,
           "Model": "models/weapons/clone_mortar_deployed/clone_mortar_deployed.vmdl",
           "RenderType": "On",
@@ -1407,7 +1407,103 @@
       ]
     },
     {
-      "__guid": "93e62df0-d1e5-46ec-ac6e-3e80de9cf1ff",
+      "__guid": "cb843017-b008-414e-92b2-9ecf5e764d6b",
+      "Flags": 0,
+      "Name": "Pedestal_09_Mines",
+      "Position": "282,-12,14.00",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.680,0.360,0.560",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "98aef84e-039c-4931-b60c-694a943b9510",
+          "BodyGroups": 18446744073709551615,
+          "MaterialOverride": "materials/default.vmat",
+          "Model": "models/dev/box.vmdl",
+          "RenderType": "On",
+          "Tint": "0.14,0.16,0.19,1"
+        }
+      ]
+    },
+    {
+      "__guid": "735d6a1f-ff8d-45a0-b06b-cece74c6575c",
+      "Flags": 0,
+      "Name": "09a_SW_AP_Mine_Ground_1x",
+      "Position": "272,-26,0",
+      "Rotation": "0.00000,0.00000,-0.21644,0.97630",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "83bbbfe6-46e8-40a8-9b52-2d2ce3de759f",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/weapons/sw_ap_mine/sw_ap_mine.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "adfcb05a-6dfd-4711-925b-b78bc1764834",
+      "Flags": 0,
+      "Name": "09b_SW_Vehicle_Mine_Ground_1x",
+      "Position": "290,-26,0",
+      "Rotation": "0.00000,0.00000,0.13053,0.99144",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "15beac94-9e65-48f7-8c88-40e8e3f369d1",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/weapons/sw_vehicle_mine/sw_vehicle_mine.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "f3bddba0-57eb-4293-8224-03128f012e47",
+      "Flags": 0,
+      "Name": "09c_SW_AP_Mine_Pedestal_2x",
+      "Position": "273,-12,28",
+      "Rotation": "0.00000,0.00000,-0.30071,0.95372",
+      "Scale": "2.2,2.2,2.2",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "615c16f3-86fa-4ab3-b481-caddcecccdac",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/weapons/sw_ap_mine/sw_ap_mine.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "05509102-748f-4d61-9f8a-dd54d2f2ce1e",
+      "Flags": 0,
+      "Name": "09d_SW_Vehicle_Mine_Pedestal_2x",
+      "Position": "291,-12,28",
+      "Rotation": "0.00000,0.00000,0.21644,0.97630",
+      "Scale": "2.2,2.2,2.2",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "42a99ec4-1cb9-45e4-8149-61fa5664c5da",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/weapons/sw_vehicle_mine/sw_vehicle_mine.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ]
+    },
+    {
+      "__guid": "cedac714-3e9b-4fdf-bb35-37ea1507cc33",
       "Flags": 0,
       "Name": "10_Standard_Trooper_Ref",
       "Position": "-120,48,0",
@@ -1417,13 +1513,13 @@
       "Components": [
         {
           "__type": "CloneWars.Equipment.CloneEquipmentFitSync",
-          "__guid": "008dcb02-ce39-4346-9b68-f6803e1f28e8",
+          "__guid": "ba277b8c-cbe0-4056-abb7-19b045051595",
           "AutoHideStandardBeltWithPouches": true
         }
       ],
       "Children": [
         {
-          "__guid": "2850eab8-0c8f-49df-8b24-f4009e4c5e11",
+          "__guid": "e85923ef-2754-4e17-a81c-727a328fd83d",
           "Flags": 0,
           "Name": "Helmet",
           "Position": "0,0,0",
@@ -1433,7 +1529,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "b9864c58-96fb-4341-84ee-b86040d30b0e",
+              "__guid": "37fdd039-409b-4e66-ace7-6aa65087da71",
               "BodyGroups": 18446744073709551615,
               "Model": "models/standard_trooper/standard_helmet.vmdl",
               "RenderType": "On",
@@ -1442,7 +1538,7 @@
           ]
         },
         {
-          "__guid": "98a84ce5-5670-467d-a2a3-68f85fe7dae3",
+          "__guid": "8484e51c-a5a5-4b16-bedb-719eacb2e9b2",
           "Flags": 0,
           "Name": "Chest",
           "Position": "0,0,0",
@@ -1452,7 +1548,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "23e42a61-9ed3-40a1-bb37-4cc0ee8baf84",
+              "__guid": "de9fbad0-a8c1-493f-b7df-965545fdbb48",
               "BodyGroups": 18446744073709551615,
               "Model": "models/standard_trooper/standard_chest.vmdl",
               "RenderType": "On",
@@ -1461,7 +1557,7 @@
           ]
         },
         {
-          "__guid": "b1d09afb-c764-4a48-b35c-a633004f3acd",
+          "__guid": "74b18573-4b13-4273-884f-1cc9a3334009",
           "Flags": 0,
           "Name": "Legs",
           "Position": "0,0,0",
@@ -1471,7 +1567,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "5dc6eee7-93c5-4f75-bdd5-6f2c2613248f",
+              "__guid": "4a311bdd-ab95-4479-8ebd-8339686fc41b",
               "BodyGroups": 18446744073709551614,
               "Model": "models/standard_trooper/standard_legs.vmdl",
               "RenderType": "On",
@@ -1480,7 +1576,7 @@
           ]
         },
         {
-          "__guid": "3f972134-f522-4eed-bc5d-f13d5dd3dc1c",
+          "__guid": "292be735-c5da-4c6d-81eb-b2b33f030f8d",
           "Flags": 0,
           "Name": "TacticalBackpack",
           "Position": "0,0,0",
@@ -1490,7 +1586,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "f62d2364-b22f-4e67-91fa-d1c6bef7aaee",
+              "__guid": "3f04d29c-da61-4912-9ab1-989b6a8c11d1",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/tactical_backpack/tactical_backpack.vmdl",
               "RenderType": "On",
@@ -1499,7 +1595,7 @@
           ]
         },
         {
-          "__guid": "6045f73c-22ef-44c7-8421-0b7e89bf1002",
+          "__guid": "3de42950-18eb-4d6e-bba6-ae7f0d0a1efc",
           "Flags": 0,
           "Name": "BeltPouches",
           "Position": "0,0,0",
@@ -1509,7 +1605,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "9a1de882-9093-4ce9-b982-597505811751",
+              "__guid": "7940f4f5-75c9-4df1-81c4-6975faa67b70",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/belt_pouches/belt_pouches.vmdl",
               "RenderType": "On",
@@ -1520,7 +1616,7 @@
       ]
     },
     {
-      "__guid": "3c01fce9-00d2-4d79-bdcf-9996eafc7eb3",
+      "__guid": "2efd44a1-0912-430c-aa1b-3dcddb94e2c3",
       "Flags": 0,
       "Name": "11_501st_Trooper_Ref",
       "Position": "-30,48,0",
@@ -1530,13 +1626,13 @@
       "Components": [
         {
           "__type": "CloneWars.Equipment.CloneEquipmentFitSync",
-          "__guid": "bfcbbada-8287-4205-9f93-980165089d2f",
+          "__guid": "20c6b1ea-53a5-4e84-b7fe-5c7846fa9dbe",
           "AutoHideStandardBeltWithPouches": true
         }
       ],
       "Children": [
         {
-          "__guid": "860342ba-fcf9-415e-908f-21efd2788ead",
+          "__guid": "ab4e1dac-2e42-4919-9929-d2a5c6d74b08",
           "Flags": 0,
           "Name": "Helmet",
           "Position": "0,0,0",
@@ -1546,7 +1642,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "8f17a6a7-9dfb-45fc-a23f-d0e05078d3fa",
+              "__guid": "564274a2-fa51-4184-a111-cf140e01439b",
               "BodyGroups": 18446744073709551615,
               "Model": "models/legion501/l501_helmet.vmdl",
               "RenderType": "On",
@@ -1555,7 +1651,7 @@
           ]
         },
         {
-          "__guid": "a0844869-2485-458a-92d4-362b39e7e818",
+          "__guid": "4088a0c0-9334-4d66-a0b1-179b58767db6",
           "Flags": 0,
           "Name": "Chest",
           "Position": "0,0,0",
@@ -1565,7 +1661,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "9f599560-98cc-4b9e-abd2-e1d7ca964af7",
+              "__guid": "b587a443-4600-4160-8a1a-474ebc32049b",
               "BodyGroups": 18446744073709551615,
               "Model": "models/legion501/l501_chest.vmdl",
               "RenderType": "On",
@@ -1574,7 +1670,7 @@
           ]
         },
         {
-          "__guid": "8b26944d-51f3-4ed5-a5c4-25c3d8447d19",
+          "__guid": "80f73a9b-56ec-4ab4-b62c-72b56921de9b",
           "Flags": 0,
           "Name": "Legs",
           "Position": "0,0,0",
@@ -1584,7 +1680,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "759da1f6-bd1b-4082-a434-aaf1e774b847",
+              "__guid": "262d3fa7-24db-45e6-8367-0ba071169ca4",
               "BodyGroups": 18446744073709551615,
               "Model": "models/legion501/l501_legs.vmdl",
               "RenderType": "On",
@@ -1593,7 +1689,7 @@
           ]
         },
         {
-          "__guid": "76297c57-65d2-4dca-85f9-898880bdd0f9",
+          "__guid": "a6038a68-afb2-46bc-8b45-83e29220d62a",
           "Flags": 0,
           "Name": "ChestAmmoRig",
           "Position": "0,0,0",
@@ -1603,7 +1699,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "91651042-35c9-46b4-9953-254ff8b23f4e",
+              "__guid": "4a965216-4371-4826-ab0c-9ef2181a99bf",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/chest_ammo_rig/chest_ammo_rig.vmdl",
               "RenderType": "On",
@@ -1612,7 +1708,7 @@
           ]
         },
         {
-          "__guid": "455c749e-2aa0-40db-88e8-e3df60ee3913",
+          "__guid": "4be6afcf-ffe2-428f-9926-d5ed805e08c8",
           "Flags": 0,
           "Name": "Macrobinoculars",
           "Position": "0,0,0",
@@ -1622,7 +1718,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "24a0c2b1-527f-4e59-8495-b1a0d96fc28d",
+              "__guid": "e0bf2a2b-4f86-4e14-b65a-4670060356d1",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/macrobinoculars/macrobinoculars.vmdl",
               "RenderType": "On",
@@ -1631,7 +1727,7 @@
           ]
         },
         {
-          "__guid": "e64e4329-3451-4790-a6b6-2b7daef10f16",
+          "__guid": "cd0c8097-20eb-4e0f-9fd3-f51c5f56955c",
           "Flags": 0,
           "Name": "Phase2StandardBackpack",
           "Position": "0,0,0",
@@ -1641,7 +1737,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "d289c895-0e02-4a10-af59-77954d8e051d",
+              "__guid": "6ae21f4b-66cd-4e1d-b415-61f478c58bc1",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/phase2_standard_backpack/phase2_standard_backpack.vmdl",
               "RenderType": "On",
@@ -1652,7 +1748,7 @@
       ]
     },
     {
-      "__guid": "fb859126-c937-4e31-8245-669b00955f8b",
+      "__guid": "bbbd5219-19c9-4a43-9eec-05c9d6772e51",
       "Flags": 0,
       "Name": "12_501st_ARC_Trooper_DualDC17_Ref",
       "Position": "60,48,0",
@@ -1662,13 +1758,13 @@
       "Components": [
         {
           "__type": "CloneWars.Equipment.CloneEquipmentFitSync",
-          "__guid": "20380951-84a5-42ff-bed5-b2c49b0c4040",
+          "__guid": "bcb12642-9e3f-48dc-bf34-771402fcb117",
           "AutoHideStandardBeltWithPouches": true
         }
       ],
       "Children": [
         {
-          "__guid": "4ff521ec-be67-4ff6-bea1-c8761e2db1f8",
+          "__guid": "d04284b8-f4e2-44a4-b542-a7037068cbf6",
           "Flags": 0,
           "Name": "Helmet",
           "Position": "0,0,0",
@@ -1678,7 +1774,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "48f0e3ef-5755-4f9d-b528-b3692efcc7eb",
+              "__guid": "7a5cb60b-2da8-4152-b8cd-7803b9ce1deb",
               "BodyGroups": 18446744073709551615,
               "Model": "models/legion501/l501_helmet.vmdl",
               "RenderType": "On",
@@ -1687,7 +1783,7 @@
           ]
         },
         {
-          "__guid": "595db934-4e27-4395-ae70-74a4bbeb98f7",
+          "__guid": "98052e7f-248d-4782-bf83-7b22eb9208a9",
           "Flags": 0,
           "Name": "Chest",
           "Position": "0,0,0",
@@ -1697,7 +1793,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "d9207a24-0f6b-47ee-bcde-e3401924dfca",
+              "__guid": "7affa73c-531b-45f6-8e6e-5ccdbfc4d01b",
               "BodyGroups": 18446744073709551615,
               "Model": "models/legion501/l501_chest.vmdl",
               "RenderType": "On",
@@ -1706,7 +1802,7 @@
           ]
         },
         {
-          "__guid": "a11f5a3e-7e0b-4f26-b365-9c59157fc13d",
+          "__guid": "5738ee41-c331-4992-bcec-4d01f62fbe81",
           "Flags": 0,
           "Name": "Legs",
           "Position": "0,0,0",
@@ -1716,7 +1812,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "32080ae5-0490-4e3a-ba16-0013f9caf248",
+              "__guid": "994f95fa-f5bd-4ca0-8437-4fccc163a48b",
               "BodyGroups": 18446744073709551614,
               "Model": "models/legion501/l501_legs.vmdl",
               "RenderType": "On",
@@ -1725,7 +1821,7 @@
           ]
         },
         {
-          "__guid": "499c2763-6622-4d6a-a91e-3ce4be9ae235",
+          "__guid": "3c763922-5d78-484f-9351-630748a4220f",
           "Flags": 0,
           "Name": "ArcPauldron",
           "Position": "0,0,0",
@@ -1735,7 +1831,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "a20a6952-81d9-4e1d-8f3b-871c884e13d9",
+              "__guid": "48cfb4cb-62c3-4c79-adc1-a4f9497fd146",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/arc_pauldron/arc_pauldron.vmdl",
               "RenderType": "On",
@@ -1744,7 +1840,7 @@
           ]
         },
         {
-          "__guid": "38dc61ee-852b-4240-aa4e-0dc9aac941f3",
+          "__guid": "883b3bef-fedf-4771-8c4e-6b79f7225472",
           "Flags": 0,
           "Name": "Rangefinder",
           "Position": "0,0,0",
@@ -1754,7 +1850,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "c4e8640f-f88e-4f13-89b7-0c17e5480acc",
+              "__guid": "708de68b-8305-459f-a660-babc8f740a6f",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/rangefinder_antenna/rangefinder_antenna.vmdl",
               "RenderType": "On",
@@ -1763,7 +1859,7 @@
           ]
         },
         {
-          "__guid": "a8128493-c017-4059-bff7-3538c974243d",
+          "__guid": "018f8c06-5ebe-4e26-9dfc-b40a17af83b4",
           "Flags": 0,
           "Name": "ArcKama",
           "Position": "0,0,0",
@@ -1773,7 +1869,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "b7ce8ff9-dd38-4649-9ba2-b84f43d19ee7",
+              "__guid": "9fff6c73-8e80-47ea-88a5-76238346ab28",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/arc_kama/arc_kama.vmdl",
               "RenderType": "On",
@@ -1782,7 +1878,7 @@
           ]
         },
         {
-          "__guid": "8b295ff7-fe1f-4eeb-892e-72a699fff5d9",
+          "__guid": "56987ab9-e4d2-424b-afe6-3c780ea79d93",
           "Flags": 0,
           "Name": "BeltPouches",
           "Position": "0,0,0",
@@ -1792,7 +1888,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "83d22284-0351-4a73-800c-319e727f1d62",
+              "__guid": "db285766-a3f3-460f-b66d-1ee9b612ed9f",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/belt_pouches/belt_pouches.vmdl",
               "RenderType": "On",
@@ -1801,7 +1897,7 @@
           ]
         },
         {
-          "__guid": "9ce7de5a-41d4-4123-a955-7950ae8d1212",
+          "__guid": "fb328304-e234-4dd2-b0bc-dbd8c11ed8e3",
           "Flags": 0,
           "Name": "DC17HolsterRig",
           "Position": "0,0,0",
@@ -1811,7 +1907,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "935d1d4e-8ca0-4ee9-905c-6b5695700c87",
+              "__guid": "70c13bf5-eaef-4da0-b847-82f51f07499a",
               "BodyGroups": 2,
               "Model": "models/clone_attachments/dc17_holster_rig/dc17_holster_rig.vmdl",
               "RenderType": "On",
@@ -1820,7 +1916,7 @@
           ]
         },
         {
-          "__guid": "9882aa12-9b4d-4e0a-8461-9164630bc20e",
+          "__guid": "717c36a4-b949-47b3-93b8-33dc343f7ea3",
           "Flags": 0,
           "Name": "Holstered_DC17_Left",
           "Position": "10.33,1.85,36.25",
@@ -1830,7 +1926,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "15ace716-70c3-4643-83b6-df0c3d14065b",
+              "__guid": "d3dda1b5-a50e-4c52-9177-7be0afaa8939",
               "BodyGroups": 18446744073709551615,
               "Model": "models/weapons/dc17_blaster/dc17_blaster.vmdl",
               "RenderType": "On",
@@ -1839,7 +1935,7 @@
           ]
         },
         {
-          "__guid": "155762f1-66df-4e12-b1df-99abbf17a856",
+          "__guid": "5ff87fe9-954d-4899-a36f-3f31d0d3b133",
           "Flags": 0,
           "Name": "Holstered_DC17_Right",
           "Position": "-10.33,1.85,36.25",
@@ -1849,7 +1945,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "375511b9-1862-49c7-b0ed-e74d746551bd",
+              "__guid": "0a4a5ed6-53ed-4151-88e2-e69f40c12709",
               "BodyGroups": 18446744073709551615,
               "Model": "models/weapons/dc17_blaster/dc17_blaster.vmdl",
               "RenderType": "On",
@@ -1860,7 +1956,7 @@
       ]
     },
     {
-      "__guid": "09a2d66a-1522-4324-a3b7-87fc6a9ae43f",
+      "__guid": "8215752f-0d1e-4f2c-b06a-f77c89c6706f",
       "Flags": 0,
       "Name": "13_212th_Mortar_Trooper_BackPack_Ref",
       "Position": "228,48,0",
@@ -1870,13 +1966,13 @@
       "Components": [
         {
           "__type": "CloneWars.Equipment.CloneEquipmentFitSync",
-          "__guid": "f4ff0c53-5e5f-4b10-8816-77298d4d98ad",
+          "__guid": "fc6c93c5-23d8-47ff-a314-76e210fdbc28",
           "AutoHideStandardBeltWithPouches": true
         }
       ],
       "Children": [
         {
-          "__guid": "7b828b6f-23a2-4e6c-832f-c3513ee9040e",
+          "__guid": "48857e5d-41a4-40dc-aba6-0a28c4b3e404",
           "Flags": 0,
           "Name": "Helmet",
           "Position": "0,0,0",
@@ -1886,7 +1982,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "598d5a10-20d4-4fa7-bd4b-1b8336f7aac1",
+              "__guid": "6f2e7812-df5c-42f0-9441-94f54fda37b0",
               "BodyGroups": 18446744073709551615,
               "Model": "models/legions/legion212/legion212_helmet.vmdl",
               "RenderType": "On",
@@ -1895,7 +1991,7 @@
           ]
         },
         {
-          "__guid": "c17a65c0-faef-4831-ae2b-ec5aa1911999",
+          "__guid": "a9011837-b7f9-488f-8078-d339b8656c49",
           "Flags": 0,
           "Name": "Chest",
           "Position": "0,0,0",
@@ -1905,7 +2001,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "74b3f9c5-5b04-4db2-bf1d-077816b69de8",
+              "__guid": "c2777b51-0106-43c9-ab3f-9d7e2439920a",
               "BodyGroups": 18446744073709551615,
               "Model": "models/legions/legion212/legion212_chest.vmdl",
               "RenderType": "On",
@@ -1914,7 +2010,7 @@
           ]
         },
         {
-          "__guid": "7ca30af2-b97d-4744-9de9-91c0245d869d",
+          "__guid": "c9ca43f6-4ecb-4369-9c61-39d92ba71d85",
           "Flags": 0,
           "Name": "Legs",
           "Position": "0,0,0",
@@ -1924,7 +2020,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "b05a7244-c624-4f14-b676-09220cc90438",
+              "__guid": "738e43f7-dbd6-42bc-8eeb-240d9a9e07c7",
               "BodyGroups": 18446744073709551614,
               "Model": "models/legions/legion212/legion212_legs.vmdl",
               "RenderType": "On",
@@ -1933,7 +2029,7 @@
           ]
         },
         {
-          "__guid": "681704fa-c9d9-4b67-8ff6-105d4b5bad78",
+          "__guid": "fc4e173e-0ecd-42cc-b4f9-d6177c8052f9",
           "Flags": 0,
           "Name": "CloneMortarFolded",
           "Position": "0,0,0",
@@ -1943,7 +2039,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "06edd072-d45f-4b77-b369-d19a83a211d9",
+              "__guid": "342175be-a529-48e3-a1ca-38ec9d4875a7",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/clone_mortar_folded/clone_mortar_folded.vmdl",
               "RenderType": "On",
@@ -1952,7 +2048,7 @@
           ]
         },
         {
-          "__guid": "1590f4c5-fa1f-4c36-8f0a-4d68a9e67603",
+          "__guid": "7b531486-cb51-4707-a48b-1d99c3fa029c",
           "Flags": 0,
           "Name": "BeltPouches",
           "Position": "0,0,0",
@@ -1962,7 +2058,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "d27dc886-8579-411b-b27c-ab562e6fe702",
+              "__guid": "9169efe0-41f9-4772-bf8e-43f8c7dae8c1",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/belt_pouches/belt_pouches.vmdl",
               "RenderType": "On",
@@ -1971,7 +2067,7 @@
           ]
         },
         {
-          "__guid": "9f93d175-3df8-43bf-a498-088b4814bde6",
+          "__guid": "1725c268-b8d7-4131-bd1b-4fdef5cb5bb9",
           "Flags": 0,
           "Name": "CloneBlastVisor",
           "Position": "0,0,0",
@@ -1981,7 +2077,7 @@
           "Components": [
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "ca13a8e1-d286-4b2a-ac49-b980d2073e46",
+              "__guid": "c8f3faf9-1a04-4b37-83d6-b63f5cff7590",
               "BodyGroups": 18446744073709551615,
               "Model": "models/clone_attachments/clone_blast_visor/clone_blast_visor.vmdl",
               "RenderType": "On",

@@ -1,0 +1,204 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+    rootNode = {
+        _class = "RootNode"
+        children = [
+            {
+                _class = "MaterialGroupList"
+                children = [ {
+                    _class = "DefaultMaterialGroup"
+                    remaps = [
+                { from = "metal_gunmetal.vmat" to = "models/vehicles/laat_le/metal_gunmetal.vmat" },
+                { from = "armor_white.vmat" to = "models/vehicles/laat_le/armor_white.vmat" },
+                { from = "armor_dark.vmat" to = "models/vehicles/laat_le/armor_dark.vmat" },
+                { from = "accent_police_blue.vmat" to = "models/vehicles/laat_le/accent_police_blue.vmat" },
+                { from = "glass_tinted.vmat" to = "models/vehicles/laat_le/glass_tinted.vmat" },
+                { from = "signal_ochre.vmat" to = "models/vehicles/laat_le/signal_ochre.vmat" },
+                { from = "emissive_cyan.vmat" to = "models/vehicles/laat_le/emissive_cyan.vmat" },
+                { from = "emissive_red.vmat" to = "models/vehicles/laat_le/emissive_red.vmat" },
+                { from = "beacon_cyan.vmat" to = "models/vehicles/laat_le/beacon_cyan.vmat" },
+                { from = "beacon_red.vmat" to = "models/vehicles/laat_le/beacon_red.vmat" },
+                    ]
+                    use_global_default = false
+                } ]
+            },
+            {
+                _class = "RenderMeshList"
+                children = [ {
+                    _class = "RenderMeshFile"
+                    filename = "models/vehicles/laat_le/fbx/laat_le.fbx"
+                    import_scale = 1.0
+                } ]
+            },
+            {
+                _class = "AnimationList"
+                children = [
+                {
+                    _class = "AnimFile"
+                    name = "idle"
+                    source_filename = "models/vehicles/laat_le/fbx/idle.fbx"
+                    start_frame = 0
+                    end_frame = -1
+                    framerate = 30.0
+                    looping = true
+                    fade_in_time = 0.0
+                    fade_out_time = 0.0
+                },
+                {
+                    _class = "AnimFile"
+                    name = "doors_open"
+                    source_filename = "models/vehicles/laat_le/fbx/doors_open.fbx"
+                    start_frame = 0
+                    end_frame = -1
+                    framerate = 30.0
+                    looping = false
+                    fade_in_time = 0.0
+                    fade_out_time = 0.0
+                },
+                {
+                    _class = "AnimFile"
+                    name = "doors_close"
+                    source_filename = "models/vehicles/laat_le/fbx/doors_close.fbx"
+                    start_frame = 0
+                    end_frame = -1
+                    framerate = 30.0
+                    looping = false
+                    fade_in_time = 0.0
+                    fade_out_time = 0.0
+                },
+                {
+                    _class = "AnimFile"
+                    name = "turret_aim_left"
+                    source_filename = "models/vehicles/laat_le/fbx/turret_aim_left.fbx"
+                    start_frame = 0
+                    end_frame = -1
+                    framerate = 30.0
+                    looping = false
+                    fade_in_time = 0.0
+                    fade_out_time = 0.0
+                },
+                {
+                    _class = "AnimFile"
+                    name = "turret_aim_right"
+                    source_filename = "models/vehicles/laat_le/fbx/turret_aim_right.fbx"
+                    start_frame = 0
+                    end_frame = -1
+                    framerate = 30.0
+                    looping = false
+                    fade_in_time = 0.0
+                    fade_out_time = 0.0
+                },
+                {
+                    _class = "AnimFile"
+                    name = "turret_aim_up"
+                    source_filename = "models/vehicles/laat_le/fbx/turret_aim_up.fbx"
+                    start_frame = 0
+                    end_frame = -1
+                    framerate = 30.0
+                    looping = false
+                    fade_in_time = 0.0
+                    fade_out_time = 0.0
+                },
+                {
+                    _class = "AnimFile"
+                    name = "turret_aim_down"
+                    source_filename = "models/vehicles/laat_le/fbx/turret_aim_down.fbx"
+                    start_frame = 0
+                    end_frame = -1
+                    framerate = 30.0
+                    looping = false
+                    fade_in_time = 0.0
+                    fade_out_time = 0.0
+                },
+                ]
+            },
+            {
+                _class = "AttachmentList"
+                children = [
+                { _class = "Attachment" name = "muzzle_left" parent_bone = "turret_pitch" relative_origin = [ 35.19685, 4.72441, 0.00000 ] relative_angles = [ 0.0, 0.0, 0.0 ] weight = 1.0 },
+                { _class = "Attachment" name = "muzzle_right" parent_bone = "turret_pitch" relative_origin = [ 35.19685, -4.72441, 0.00000 ] relative_angles = [ 0.0, 0.0, 0.0 ] weight = 1.0 },
+                { _class = "Attachment" name = "spotlight_left" parent_bone = "root" relative_origin = [ 109.05512, 42.51969, 41.33858 ] relative_angles = [ 0.0, 0.0, 0.0 ] weight = 1.0 },
+                { _class = "Attachment" name = "spotlight_right" parent_bone = "root" relative_origin = [ 109.05512, -42.51969, 41.33858 ] relative_angles = [ 0.0, 0.0, 0.0 ] weight = 1.0 },
+                ]
+            },
+            {
+                _class = "PhysicsShapeList"
+                children = [
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "aft"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ -87.40157, 0.00000, 72.04724 ]
+                    dimensions = [ 81.88976, 76.37795, 81.88976 ]
+                },
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "forward"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ 57.48031, 0.00000, 71.65354 ]
+                    dimensions = [ 59.05512, 79.92126, 79.52756 ]
+                },
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "cockpit"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ 105.51181, 0.00000, 74.40945 ]
+                    dimensions = [ 37.00787, 44.48819, 56.69291 ]
+                },
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "deck"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ -9.05512, 0.00000, 27.95276 ]
+                    dimensions = [ 74.80315, 81.49606, 12.20472 ]
+                },
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "roof"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ -9.05512, 0.00000, 107.48031 ]
+                    dimensions = [ 74.80315, 80.70866, 21.65354 ]
+                },
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "skid_l"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ -14.96063, 33.46457, 2.75591 ]
+                    dimensions = [ 177.95276, 7.87402, 5.51181 ]
+                },
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "skid_r"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ -14.96063, -33.46457, 2.75591 ]
+                    dimensions = [ 177.95276, 7.87402, 5.51181 ]
+                },
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "power_l"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ -39.76378, 48.42520, 112.20472 ]
+                    dimensions = [ 202.36220, 19.68504, 20.86614 ]
+                },
+                {
+                    _class = "PhysicsShapeBox"
+                    name = "power_r"
+                    surface_prop = "metal"
+                    collision_tags = "solid"
+                    origin = [ -39.76378, -48.42520, 112.20472 ]
+                    dimensions = [ 202.36220, 19.68504, 20.86614 ]
+                },
+                ]
+            },
+        ]
+        model_archetype = "animated_prop_model"
+    }
+}

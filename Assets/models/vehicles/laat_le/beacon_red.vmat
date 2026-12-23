@@ -1,0 +1,19 @@
+Layer0
+{
+    shader "standard.vfx"
+    F_METALNESS_TEXTURE "1"
+    TextureNormal "models/vehicles/laat_le/textures/optics_normal.png"
+    TextureAmbientOcclusion "models/vehicles/laat_le/textures/optics_ambientOcclusion.png"
+    TextureColor "models/vehicles/laat_le/textures/emissive_red_baseColor.png"
+    TextureRoughness "models/vehicles/laat_le/textures/lens_roughness.png"
+    TextureMetalness "models/vehicles/laat_le/textures/lens_metallic.png"
+    TextureSelfIllumMask "models/vehicles/laat_le/textures/beacon_emissive.png"
+    F_SELF_ILLUM "1"
+    g_vSelfIllumTint "[1 1 1 1]"
+    g_flSelfIllumScale "3"
+    g_flSelfIllumBrightness "3"
+    g_flSelfIllumAlbedoFactor "1"
+    g_vSelfIllumScrollSpeed "[1.35 0]"
+    g_vSelfIllumOffset "[0.5 0]"
+    g_vTexCoordScale "[0.01 1]"
+}

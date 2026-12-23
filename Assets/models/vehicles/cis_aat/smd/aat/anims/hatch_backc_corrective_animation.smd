@@ -1,0 +1,18 @@
+// Created by Crowbar 0.68
+version 1
+nodes
+  0 "Body" -1
+  1 "Gun .L" 0
+  2 "Head" 0
+  3 "barrel" 2
+  4 "barrel_end" 3
+  5 "Gun .R" 0
+  6 "Top Hatch .R" 2
+  7 "Top Hatch .L" 2
+  8 "Rear Hatch" 0
+  9 "Front Hatch" 0
+end
+skeleton
+  time 0
+    0 0.000000 0.000000 0.000000 0.000000 0.000000 -1.570796
+end
