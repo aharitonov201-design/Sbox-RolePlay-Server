@@ -98,6 +98,285 @@
 				]
 			},
 			{
+				_class = "AnimationList"
+				children = 
+				[
+					{
+						_class = "AnimFile"
+						name = "bf2_idle"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_idle.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 119
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_walk_fwd"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_walk_fwd.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 32
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_walk_bwd"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_walk_bwd.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 28
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_run_fwd"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_run_fwd.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 20
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_run_left"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_run_left.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 17
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_run_right"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_run_right.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 16
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_sprint_fwd"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_sprint_fwd.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 16
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_sneak_fwd"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_sneak_fwd.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 42
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_crouch_idle"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_crouch_idle.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 119
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_crouch_run"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_crouch_run.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 22
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_emote_march"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_emote_march.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = true
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 70
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_emote_droids"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_emote_droids.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = false
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 57
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_overheat_fail"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_overheat_fail.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = false
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 63
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_death_blaster"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_death_blaster.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = false
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 47
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_death_explosion"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_death_explosion.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = false
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 26
+						framerate = 30.0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "bf2_getup"
+						source_filename = "models/cis_droids/b1_battle_droid/anims/bf2_getup.fbx"
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = false
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						source_frame_start = 0
+						source_frame_end = 85
+						framerate = 30.0
+						reverse = false
+					},
+				]
+				default_root_bone_name = ""
+			},
+			{
 				_class = "RenderMeshList"
 				children = 
 				[

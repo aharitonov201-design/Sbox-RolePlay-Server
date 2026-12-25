@@ -1,0 +1,406 @@
+{
+  "__guid": "8c4494bc-5b0a-527e-9330-2bb8ed5cf07f",
+  "GameObjects": [
+    {
+      "__guid": "5db34206-20b9-582b-ad35-9161271637ea",
+      "Flags": 0,
+      "Name": "Sun",
+      "Rotation": "-0.16,0.42,0.22,0.86",
+      "Tags": "light_directional,light",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.DirectionalLight",
+          "__guid": "bdbb6811-4a26-56c4-9d61-4fc450a5a546",
+          "FogMode": "Disabled",
+          "FogStrength": 0,
+          "LightColor": "1,0.97,0.94,1",
+          "Shadows": true,
+          "SkyColor": "0.35,0.40,0.48,1"
+        }
+      ]
+    },
+    {
+      "__guid": "889ae13a-706d-5ef8-95c1-048487860636",
+      "Flags": 0,
+      "Name": "2D Skybox",
+      "Tags": "skybox",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkyBox2D",
+          "__guid": "7596eb1d-ca2f-5f36-b210-029b4a56bca0",
+          "SkyMaterial": "materials/skybox/skybox_day_01.vmat",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "ff91b987-2796-58de-81cf-428c40a73fbd",
+          "Texture": "textures/cubemaps/default2.vtex",
+          "Bounds": {
+            "Mins": "-1000,-1000,-256",
+            "Maxs": "1000,1000,1024"
+          },
+          "DelayBetweenUpdates": 0.1
+        }
+      ]
+    },
+    {
+      "__guid": "c9a533ae-55e9-5788-9baf-0d5324c525fb",
+      "Flags": 0,
+      "Name": "AnimTestFloor",
+      "Position": "0,60,-6.25",
+      "Rotation": "0,0,0,1",
+      "Scale": "14,10,0.25",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "b03e8145-a218-5810-b5bf-09c207c76169",
+          "Model": "models/dev/box.vmdl",
+          "MaterialOverride": "materials/dev/reflectivity_30.vmat"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "ed78651c-2490-5a7d-b32a-27acff9f6474",
+          "Scale": "50,50,50"
+        }
+      ]
+    },
+    {
+      "__guid": "4eb51e94-9fca-5e39-b631-00fbf78cf874",
+      "Flags": 0,
+      "Name": "Main Camera",
+      "Position": "0,-220,95",
+      "Rotation": "0.10,0,0.70,0.70",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "6d95c1e3-4bb2-5120-9ed7-aec0593b60ef",
+          "FieldOfView": 60,
+          "ZFar": 10000,
+          "ZNear": 1
+        }
+      ]
+    },
+    {
+      "__guid": "619e9be7-a00b-5531-93d5-8d51e6114f0f",
+      "Flags": 0,
+      "Name": "B1_BF2_Idle",
+      "Position": "-162.50,0.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "8334d106-f0f7-55f2-9296-83cbea0e34ed",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/cis_droids/b1_battle_droid/b1_battle_droid.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_idle",
+            "Looping": true,
+            "Blending": false
+          }
+        }
+      ]
+    },
+    {
+      "__guid": "8c570da8-5571-505a-ae4e-5b40bc9749b7",
+      "Flags": 0,
+      "Name": "B1_BF2_Walk_Fwd",
+      "Position": "-97.50,0.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "8c8f34ab-82d7-5b5e-af44-f4e87a7f3371",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/cis_droids/b1_battle_droid/b1_battle_droid.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_walk_fwd",
+            "Looping": true,
+            "Blending": false
+          }
+        }
+      ]
+    },
+    {
+      "__guid": "dd5b7ac4-76fa-5008-92f3-553fdd377324",
+      "Flags": 0,
+      "Name": "B1_BF2_Run_Fwd",
+      "Position": "-32.50,0.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "1d36e271-d6c9-5174-a284-040d39c37ae4",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/cis_droids/b1_battle_droid/b1_battle_droid.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_run_fwd",
+            "Looping": true,
+            "Blending": false
+          },
+          "MaterialGroup": "geonosis"
+        }
+      ]
+    },
+    {
+      "__guid": "6ab13da9-ca2a-5c5a-a6ab-decf471dfa1d",
+      "Flags": 0,
+      "Name": "B1_BF2_Sprint_Fwd",
+      "Position": "32.50,0.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "7e5922f8-b188-54fc-a8c0-8ceef2bf61d5",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/cis_droids/b1_battle_droid/b1_battle_droid.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_sprint_fwd",
+            "Looping": true,
+            "Blending": false
+          },
+          "MaterialGroup": "security"
+        }
+      ]
+    },
+    {
+      "__guid": "6acd0d88-c8f9-5db3-9320-fc13c42d8095",
+      "Flags": 0,
+      "Name": "B1_BF2_Emote_March",
+      "Position": "97.50,0.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "cf1b75e7-f866-5650-9bbe-52d7a3c7e908",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/cis_droids/b1_battle_droid/b1_battle_droid.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_emote_march",
+            "Looping": true,
+            "Blending": false
+          },
+          "MaterialGroup": "officer"
+        }
+      ]
+    },
+    {
+      "__guid": "f858e748-b291-5874-bf7b-db1015aefd8a",
+      "Flags": 0,
+      "Name": "B1_BF2_Crouch_Idle",
+      "Position": "162.50,0.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "4d688050-143e-52d3-873a-ed0a7ad10752",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/cis_droids/b1_battle_droid/b1_battle_droid.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_crouch_idle",
+            "Looping": true,
+            "Blending": false
+          },
+          "MaterialGroup": "kashyyyk"
+        }
+      ]
+    },
+    {
+      "__guid": "4023f21b-4232-5419-be69-40082f17c7de",
+      "Flags": 0,
+      "Name": "Clone501_BF2_Idle",
+      "Position": "-162.50,120.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "69be0f23-a779-5471-8681-56dd1a2c22d4",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/bf2_anim_test/clone_501st/clone_501st_bf2.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_idle",
+            "Looping": true,
+            "Blending": false
+          }
+        }
+      ]
+    },
+    {
+      "__guid": "4ce09e65-f08f-551c-b5de-e7b75ff6d4d6",
+      "Flags": 0,
+      "Name": "Clone501_BF2_Walk_Fwd",
+      "Position": "-97.50,120.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "6b5d8238-72fc-5a51-952e-03cde5258ce3",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/bf2_anim_test/clone_501st/clone_501st_bf2.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_walk_fwd",
+            "Looping": true,
+            "Blending": false
+          }
+        }
+      ]
+    },
+    {
+      "__guid": "ba28fce2-0f48-520f-b5f7-022959495c3e",
+      "Flags": 0,
+      "Name": "Clone501_BF2_Run_Fwd",
+      "Position": "-32.50,120.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "e82b73d8-0a5c-5253-93ed-89aaf6b6b411",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/bf2_anim_test/clone_501st/clone_501st_bf2.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_run_fwd",
+            "Looping": true,
+            "Blending": false
+          }
+        }
+      ]
+    },
+    {
+      "__guid": "05bea7b2-d5d2-5e43-af80-44c14cebe5e5",
+      "Flags": 0,
+      "Name": "Clone501_BF2_Sprint_Charge",
+      "Position": "32.50,120.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "581c9ab2-6234-5092-89d1-e36deb98047b",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/bf2_anim_test/clone_501st/clone_501st_bf2.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_sprint_charge",
+            "Looping": true,
+            "Blending": false
+          }
+        }
+      ]
+    },
+    {
+      "__guid": "1ed9ccaf-a077-5f40-b1b7-1d01ed65e7a0",
+      "Flags": 0,
+      "Name": "Clone501_BF2_Crouch_Run",
+      "Position": "97.50,120.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "a85e7b51-5277-57d1-a863-ccd66a470a67",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/bf2_anim_test/clone_501st/clone_501st_bf2.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_crouch_run",
+            "Looping": true,
+            "Blending": false
+          }
+        }
+      ]
+    },
+    {
+      "__guid": "5bd8f10d-8c59-5b52-adc3-49dbbe214fa1",
+      "Flags": 0,
+      "Name": "Clone501_BF2_Melee_Strike",
+      "Position": "162.50,120.00,0.00",
+      "Rotation": "0,0,-0.707107,0.707107",
+      "Scale": "1,1,1",
+      "Enabled": true,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "5af87465-202d-5955-aeda-b765d42da100",
+          "BodyGroups": 18446744073709551615,
+          "Model": "models/bf2_anim_test/clone_501st/clone_501st_bf2.vmdl",
+          "RenderType": "On",
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": false,
+          "Sequence": {
+            "Name": "bf2_melee_strike",
+            "Looping": true,
+            "Blending": false
+          }
+        }
+      ]
+    }
+  ],
+  "SceneProperties": {
+    "FixedUpdateFrequency": 50,
+    "MaxFixedUpdates": 5,
+    "NetworkFrequency": 30,
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "Title": "BF2 Character Animations Test (B1 Droid & 501st Clone)",
+    "Description": "Real extracted Star Wars Battlefront II character animations playing live on B1 Battle Droid (native skeleton) and 501st Clone Trooper (citizen retargeted)."
+  },
+  "ResourceVersion": 2,
+  "Title": "BF2 Character Animations Test",
+  "Description": "Real SWBF2 animations on B1 Battle Droid and 501st Clone Trooper.",
+  "__references": [],
+  "__version": 2
+}

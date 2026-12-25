@@ -1,0 +1,15 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+
+	F_TRANSLUCENT 1
+
+	TextureAmbientOcclusion "materials/default/default_ao.tga"
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	TextureColor "[0.050000 0.140000 0.180000 0.000000]"
+	g_flMetalness "0.150"
+	TextureNormal "materials/default/default_normal.tga"
+	TextureRoughness "[0.050000 0.050000 0.050000 0.000000]"
+	g_flOpacityScale "0.350"
+	TextureTranslucency "[1.000000 1.000000 1.000000 0.000000]"
+}
